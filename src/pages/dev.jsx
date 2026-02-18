@@ -393,17 +393,21 @@ export default function Dev() {
     background: 'transparent',
     marginLeft: '152px',
     lineHeight: '50px', marginBottom: '20px',boxShadow: 'none'}}>
-                                        <p className="fraunces text-[14px] leading-[24px] font-[400] text-[#767469] mb-1" style={{fontSize:'20px'}}>
-                                            Bridal Stylist Masterclass
-                                        </p>
-                                        <p className="fraunces text-[14px] leading-[24px] font-[400] text-[#070202] mb-2" style={{fontSize:'20px'}}>
-                                            with Celebrity Stylist Tanya Gharvi
-                                        </p>
-                                        <div className="flex items-center gap-2 text-[12px] mb-3" style={{fontSize:'12px'}}>
-                                            <span className="text-[#924E4E] font-[300]">20th February</span>
-                                            <span className="h-3 w-px bg-[#C8A89A]" />
-                                            <span className="text-[#56544E] font-[300]">3 PM Onwards</span>
-                                        </div>
+                                        {!showWaitlistForm && (
+                                            <>
+                                                <p className="fraunces text-[14px] leading-[24px] font-[400] text-[#767469] mb-1" style={{fontSize:'20px'}}>
+                                                    Bridal Stylist Masterclass
+                                                </p>
+                                                <p className="fraunces text-[14px] leading-[24px] font-[400] text-[#070202] mb-2" style={{fontSize:'20px'}}>
+                                                    with Celebrity Stylist Tanya Gharvi
+                                                </p>
+                                                <div className="flex items-center gap-2 text-[12px] mb-3" style={{fontSize:'12px'}}>
+                                                    <span className="text-[#924E4E] font-[300]">20th February</span>
+                                                    <span className="h-3 w-px bg-[#C8A89A]" />
+                                                    <span className="text-[#56544E] font-[300]">3 PM Onwards</span>
+                                                </div>
+                                            </>
+                                        )}
                                         
                                         {!showWaitlistForm ? (
                                             <button
@@ -415,36 +419,36 @@ export default function Dev() {
                                             </button>
                                         ) : (
                                             <div className="space-y-3">
-                                                <div className="space-y-2">
-                                                    <label className="text-[12px] text-[#644117] font-[400]">My name is</label>
+                                                <div className="space-y-1">
+                                                    <label className="text-[12px] text-[#644117] font-[500] block" style={{marginBottom: '-12px', marginLeft: '5px'}}>My name is</label>
                                                     <input
                                                         type="text"
-                                                        placeholder="Type Your Name"
-                                                        className="w-full bg-white text-[#969288] text-[14px] font-normal border border-[rgba(204,173,135,0.7)] rounded-full py-2 px-3 focus:outline-none"
+                                                        placeholder="Type Your Name" style={{ padding: '0 16px', height: '40px'}}
+                                                        className="w-full bg-white text-[#644117] text-[13px] font-normal border border-[#D4BAAA] rounded-full py-2.5 px-4 placeholder-[#C8A89A] focus:outline-none focus:border-[#A76767]"
                                                     />
                                                 </div>
-                                                <div className="space-y-2">
-                                                    <label className="text-[12px] text-[#644117] font-[400]">Contact Number</label>
+                                                <div className="space-y-1">
+                                                    <label className="text-[12px] text-[#644117] font-[500] block" style={{marginBottom: '-12px', marginLeft: '5px'}}>Contact Number</label>
                                                     <input
                                                         type="tel"
-                                                        placeholder="Share Your Phone Number"
-                                                        className="w-full bg-white text-[#969288] text-[14px] font-normal border border-[rgba(204,173,135,0.7)] rounded-full py-2 px-3 focus:outline-none"
+                                                        placeholder="Share Your Phone Number" style={{border: '1px solid rgba(204, 173, 135, 0.7)',  padding: '0 8px', height: '40px' }}
+                                                        className="w-full bg-white text-[#644117] text-[12px] font-normal border border-[#D4BAAA] rounded-full py-2.5 px-4 placeholder-[#C8A89A] focus:outline-none focus:border-[#A76767]"
                                                     />
                                                 </div>
-                                                <div className="space-y-2">
-                                                    <label className="text-[12px] text-[#644117] font-[400]">E-mail</label>
+                                                <div className="space-y-1">
+                                                    <label className="text-[12px] text-[#644117] font-[500] block" style={{marginBottom: '-12px', marginLeft: '5px'}}>E-mail</label>
                                                     <input
                                                         type="email"
-                                                        placeholder="Share e-mail"
-                                                        className="w-full bg-white text-[#969288] text-[14px] font-normal border border-[rgba(204,173,135,0.7)] rounded-full py-2 px-3 focus:outline-none"
+                                                        placeholder="Share e-mail" style={{ padding: '0 16px', height: '40px'}}
+                                                        className="w-full bg-white text-[#644117] text-[12px] font-normal border border-[#D4BAAA] rounded-full py-1 px-4 placeholder-[#C8A89A] focus:outline-none focus:border-[#A76767]"
                                                     />
                                                 </div>
                                                 <button
                                                     type="button"
-                                                    className="w-full btn border-0 rounded-full bg-gradient-to-r from-[rgba(131,39,41,0.9)] to-[rgba(99,21,23,0.9)] text-white flex items-center justify-center gap-2 py-2"
+                                                    className="w-full btn border-0 rounded-full bg-gradient-to-r from-[#A85C63] to-[#8B4A50] text-white flex items-center justify-center gap-2 py-2.5 font-[500] text-[13px] mt-2" style={{marginBottom:'-40px'}}
                                                 >
-                                                    <span className="text-[14px] font-[400]">Book Now</span>
-                                                    <i className="bi bi-chevron-right bg-[#A76767] rounded-full w-5 h-5 flex items-center justify-center text-[10px]"></i>
+                                                    <span>Book Now</span>
+                                                    <i className="bi bi-chevron-right"></i>
                                                 </button>
                                             </div>
                                         )}
